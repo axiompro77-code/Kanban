@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folder-to-Kanban Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="sidebar__header">
+                <p class="sidebar__eyebrow">FOLDER-TO-KANBAN</p>
+                <h1 class="sidebar__title">Planner</h1>
+            </div>
+            <div class="sidebar__content">
+                <div class="sidebar__section-heading">
+                    <p class="sidebar__label">Папки</p>
+                    <button class="sidebar__add-button" type="button" id="show-folder-form-button">Добавить папку</button>
+                </div>
+                <form class="folder-form folder-form--hidden" id="folder-form">
+                    <label class="folder-form__label" for="folder-name-input">Название папки</label>
+                    <input class="folder-form__input" id="folder-name-input" name="folderName" type="text" maxlength="100" autocomplete="off">
+                    <div class="folder-form__actions">
+                        <button class="folder-form__button folder-form__button--primary" type="submit">Сохранить</button>
+                        <button class="folder-form__button" type="button" id="cancel-folder-form-button">Отмена</button>
+                    </div>
+                    <p class="folder-form__error" id="folder-form-error" aria-live="polite"></p>
+                </form>
+                <div class="folder-list" id="folder-list"></div>
+            </div>
+        </aside>
+
+        <main class="main-board" id="main-board"></main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
